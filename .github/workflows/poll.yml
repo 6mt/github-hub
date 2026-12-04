@@ -1,7 +1,7 @@
 name: poll
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 minutes
+    - cron: "*/15 * * * *"   # every 15 minutes (extra slots offset GitHub scheduling delays)
   workflow_dispatch: {}
 
 permissions:
